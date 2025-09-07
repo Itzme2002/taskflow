@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "react-onesignal": "^3.2.3",
+    "recharts": "^3.1.2"
+  }
+}
